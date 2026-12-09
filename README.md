@@ -9,7 +9,7 @@
 Computer Science Major | Full-Stack & AI Systems Developer
 Computer Science senior passionate about full-stack engineering, scalable backend systems (Java/Node.js), and integrating AI-powered features into modern web applications. Experienced in architecting end-to-end applications from the ground up and building real-time distributed systems.
 
-- 🔭 **Current Focus:** Building decentralized solutions on a DEVA multi agent AI
+- 🔭 **Current Focus:** [AetherOS](https://aetheros-v9mzim7xxsmakzjkklouyz.streamlit.app/) - Building decentralized solutions on a DEVA multi agent AI with Linux CLI 
 - 🤖 **Currently Building:** [DEVA](https://voice-assistant-devraj-singh-parmars-projects.vercel.app/) — an autonomous Multi-Agent AI desktop & voice assistant
 - 🚀 **Featured Project:** [UtsavNest](https://utsav-nest.vercel.app/) — a full-stack marketplace for event venues and services
 - 🎓 **Education:** B.Tech in Computer Science
