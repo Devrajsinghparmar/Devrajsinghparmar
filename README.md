@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi 👋, I'm Devraj Singh Parmar</h1>
-  <p><strong>Full-Stack Developer | Machine Learning Enthusiast | Web3 Explorer</strong></p>
+  <p><strong>Full-Stack Developer | Agentic AI Enthusiast | Web3 Explorer</strong></p>
 </div>
 
 ---
